@@ -4,8 +4,9 @@ namespace Domain;
 
 public class Order : BaseEntity
 {
-  public Order(string description)
+  public Order(int userId, string description)
   {
+    UserId = userId;
     Description = description;
     CreatedAt = DateTime.Now;
   }
